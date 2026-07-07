@@ -1,0 +1,98 @@
+{
+  "n_raw_rows_with_target": 21,
+  "target": "flexural_strength_mean",
+  "validation": "LeaveOneOut; preprocessing is fit inside each fold",
+  "augmentation": "none",
+  "best_by_rmse": [
+    {
+      "feature_set": "property_assisted",
+      "model": "gpr_fixed_kernel",
+      "n_samples": 21,
+      "mae": 20.82756453114065,
+      "rmse": 24.71831144970243,
+      "r2": -0.05684486736023686,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_only",
+      "model": "dummy_mean",
+      "n_samples": 21,
+      "mae": 21.493000000000002,
+      "rmse": 25.246575500451545,
+      "r2": -0.10250000000000026,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "property_assisted",
+      "model": "dummy_mean",
+      "n_samples": 21,
+      "mae": 21.493000000000002,
+      "rmse": 25.246575500451545,
+      "r2": -0.10250000000000026,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_only",
+      "model": "bayesian_ridge",
+      "n_samples": 21,
+      "mae": 21.545327089529078,
+      "rmse": 25.299897391429564,
+      "r2": -0.10716197608373812,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_only",
+      "model": "gpr_fixed_kernel",
+      "n_samples": 21,
+      "mae": 21.60006160635775,
+      "rmse": 25.488514443013987,
+      "r2": -0.12373185087950489,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_only",
+      "model": "ridge_alpha_10",
+      "n_samples": 21,
+      "mae": 21.93558290965444,
+      "rmse": 25.521883438797715,
+      "r2": -0.12667610634976523,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "property_assisted",
+      "model": "bayesian_ridge",
+      "n_samples": 21,
+      "mae": 21.818889696669036,
+      "rmse": 25.867716047610376,
+      "r2": -0.1574168816367718,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "property_assisted",
+      "model": "svr_rbf",
+      "n_samples": 21,
+      "mae": 20.593373754358726,
+      "rmse": 26.113465879914628,
+      "r2": -0.17951284915198373,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_only",
+      "model": "svr_rbf",
+      "n_samples": 21,
+      "mae": 20.749783763531866,
+      "rmse": 26.212617303156215,
+      "r2": -0.18848694745100714,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_only",
+      "model": "ridge_alpha_1",
+      "n_samples": 21,
+      "mae": 22.4350358678913,
+      "rmse": 26.532525064481636,
+      "r2": -0.21767337150385746,
+      "fold_errors": ""
+    }
+  ]
+}
