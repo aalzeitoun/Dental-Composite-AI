@@ -1,0 +1,148 @@
+feature_set,model,sample_index,composite,manufacturer,actual,predicted,residual
+composition_minimal,dummy_mean,0,ExthetX Plus,Dentsply,120.03,110.3385,9.691500000000005
+composition_minimal,dummy_mean,1,Filtek Supreme Plus,3M-ESPE,96.77,111.50150000000001,-14.731500000000011
+composition_minimal,dummy_mean,2,Surefill SDR flow,Dentsply Caulk,131.8,109.75,22.05000000000001
+composition_minimal,dummy_mean,3,Filtek Bulk Fill,3M ESPE,122.4,110.22,12.180000000000007
+composition_minimal,dummy_mean,4,Herculite Classic,Kerr,76.3,112.525,-36.22500000000001
+composition_minimal,dummy_mean,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,110.3,10.5
+composition_minimal,dummy_mean,6,EverX Posterior,GC,103.4,111.17,-7.769999999999996
+composition_minimal,dummy_mean,7,Venus® bulk fill,Heraeus Kulzer,122.7,110.205,12.495000000000005
+composition_minimal,dummy_mean,8,Sonic Fill,Kerr,142.8,109.2,33.60000000000001
+composition_minimal,dummy_mean,9,Xenius,"Stick Tech,",107.3,110.975,-3.674999999999997
+composition_minimal,dummy_mean,10,x-tra fil,VOCO,137.0,109.49000000000001,27.50999999999999
+composition_minimal,dummy_mean,11,Heliomolar Radiopaque,Vivadent,78.0,112.44000000000001,-34.44000000000001
+composition_minimal,dummy_mean,12,Palfique Estelite,Tokoyama,74.0,112.64000000000001,-38.640000000000015
+composition_minimal,dummy_mean,13,Herculite XR,Kerr,125.0,110.09,14.909999999999997
+composition_minimal,dummy_mean,14,TPH,Caulk Dentsply,116.0,110.54,5.459999999999994
+composition_minimal,dummy_mean,15,Admira Fusion,VOCO,86.0,112.04,-26.040000000000006
+composition_minimal,dummy_mean,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,108.44000000000001,49.55999999999999
+composition_minimal,dummy_mean,17,Filtek Supreme XTE,3M-ESPE,120.0,110.34,9.659999999999997
+composition_minimal,dummy_mean,18,Gaenial Anterior,GC,93.0,111.69000000000001,-18.690000000000012
+composition_minimal,dummy_mean,19,Grandio,VOCO,128.0,109.94000000000001,18.059999999999988
+composition_minimal,dummy_mean,20,Venus Pear,Heraeus Kulzer,67.5,112.965,-45.465
+composition_minimal,ridge_alpha_1,0,ExthetX Plus,Dentsply,120.03,130.56064420147467,-10.530644201474672
+composition_minimal,ridge_alpha_1,1,Filtek Supreme Plus,3M-ESPE,96.77,110.10996537841847,-13.33996537841847
+composition_minimal,ridge_alpha_1,2,Surefill SDR flow,Dentsply Caulk,131.8,100.17479531136969,31.62520468863032
+composition_minimal,ridge_alpha_1,3,Filtek Bulk Fill,3M ESPE,122.4,85.11841434763484,37.281585652365166
+composition_minimal,ridge_alpha_1,4,Herculite Classic,Kerr,76.3,105.90907764805254,-29.609077648052548
+composition_minimal,ridge_alpha_1,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,100.54776822502379,20.25223177497621
+composition_minimal,ridge_alpha_1,6,EverX Posterior,GC,103.4,97.15090792499183,6.249092075008178
+composition_minimal,ridge_alpha_1,7,Venus® bulk fill,Heraeus Kulzer,122.7,102.7338951174892,19.966104882510805
+composition_minimal,ridge_alpha_1,8,Sonic Fill,Kerr,142.8,112.9963875319123,29.803612468087707
+composition_minimal,ridge_alpha_1,9,Xenius,"Stick Tech,",107.3,86.04617042131625,21.25382957868375
+composition_minimal,ridge_alpha_1,10,x-tra fil,VOCO,137.0,119.93726654862596,17.062733451374044
+composition_minimal,ridge_alpha_1,11,Heliomolar Radiopaque,Vivadent,78.0,103.82572216265655,-25.825722162656547
+composition_minimal,ridge_alpha_1,12,Palfique Estelite,Tokoyama,74.0,109.51850304368892,-35.51850304368892
+composition_minimal,ridge_alpha_1,13,Herculite XR,Kerr,125.0,104.31095031132469,20.68904968867531
+composition_minimal,ridge_alpha_1,14,TPH,Caulk Dentsply,116.0,106.9335793204863,9.066420679513698
+composition_minimal,ridge_alpha_1,15,Admira Fusion,VOCO,86.0,135.3612825581635,-49.36128255816351
+composition_minimal,ridge_alpha_1,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,-524.922965522605,682.922965522605
+composition_minimal,ridge_alpha_1,17,Filtek Supreme XTE,3M-ESPE,120.0,106.94256447745444,13.05743552254556
+composition_minimal,ridge_alpha_1,18,Gaenial Anterior,GC,93.0,89.00742339729274,3.99257660270726
+composition_minimal,ridge_alpha_1,19,Grandio,VOCO,128.0,128.34855549240763,-0.34855549240762684
+composition_minimal,ridge_alpha_1,20,Venus Pear,Heraeus Kulzer,67.5,153.84851811239332,-86.34851811239332
+composition_minimal,ridge_alpha_10,0,ExthetX Plus,Dentsply,120.03,120.59747375166206,-0.5674737516620638
+composition_minimal,ridge_alpha_10,1,Filtek Supreme Plus,3M-ESPE,96.77,111.66379987757644,-14.893799877576441
+composition_minimal,ridge_alpha_10,2,Surefill SDR flow,Dentsply Caulk,131.8,97.61967327677537,34.18032672322464
+composition_minimal,ridge_alpha_10,3,Filtek Bulk Fill,3M ESPE,122.4,92.53357071580007,29.86642928419994
+composition_minimal,ridge_alpha_10,4,Herculite Classic,Kerr,76.3,109.1868227061222,-32.8868227061222
+composition_minimal,ridge_alpha_10,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,107.07954797585843,13.720452024141565
+composition_minimal,ridge_alpha_10,6,EverX Posterior,GC,103.4,105.70297266422068,-2.3029726642206754
+composition_minimal,ridge_alpha_10,7,Venus® bulk fill,Heraeus Kulzer,122.7,100.66397776694936,22.036022233050645
+composition_minimal,ridge_alpha_10,8,Sonic Fill,Kerr,142.8,110.96465195071282,31.83534804928719
+composition_minimal,ridge_alpha_10,9,Xenius,"Stick Tech,",107.3,102.40891096241437,4.89108903758563
+composition_minimal,ridge_alpha_10,10,x-tra fil,VOCO,137.0,114.34901940570225,22.65098059429775
+composition_minimal,ridge_alpha_10,11,Heliomolar Radiopaque,Vivadent,78.0,104.67034843075714,-26.670348430757144
+composition_minimal,ridge_alpha_10,12,Palfique Estelite,Tokoyama,74.0,108.90146530722302,-34.90146530722302
+composition_minimal,ridge_alpha_10,13,Herculite XR,Kerr,125.0,106.1765336025454,18.823466397454595
+composition_minimal,ridge_alpha_10,14,TPH,Caulk Dentsply,116.0,106.87097544742416,9.129024552575842
+composition_minimal,ridge_alpha_10,15,Admira Fusion,VOCO,86.0,126.3170508576339,-40.3170508576339
+composition_minimal,ridge_alpha_10,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,-293.7349312786926,451.7349312786926
+composition_minimal,ridge_alpha_10,17,Filtek Supreme XTE,3M-ESPE,120.0,119.191289296557,0.8087107034429977
+composition_minimal,ridge_alpha_10,18,Gaenial Anterior,GC,93.0,109.7309505515147,-16.730950551514695
+composition_minimal,ridge_alpha_10,19,Grandio,VOCO,128.0,117.76940124844936,10.230598751550644
+composition_minimal,ridge_alpha_10,20,Venus Pear,Heraeus Kulzer,67.5,147.38428551364115,-79.88428551364115
+composition_minimal,bayesian_ridge,0,ExthetX Plus,Dentsply,120.03,112.61225790221557,7.417742097784426
+composition_minimal,bayesian_ridge,1,Filtek Supreme Plus,3M-ESPE,96.77,112.33880290903016,-15.568802909030168
+composition_minimal,bayesian_ridge,2,Surefill SDR flow,Dentsply Caulk,131.8,100.37460941690368,31.42539058309633
+composition_minimal,bayesian_ridge,3,Filtek Bulk Fill,3M ESPE,122.4,102.10991228341155,20.29008771658846
+composition_minimal,bayesian_ridge,4,Herculite Classic,Kerr,76.3,111.17380080137852,-34.87380080137852
+composition_minimal,bayesian_ridge,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,109.30222886021936,11.497771139780639
+composition_minimal,bayesian_ridge,6,EverX Posterior,GC,103.4,109.8175213979474,-6.417521397947397
+composition_minimal,bayesian_ridge,7,Venus® bulk fill,Heraeus Kulzer,122.7,104.07933446726126,18.62066553273874
+composition_minimal,bayesian_ridge,8,Sonic Fill,Kerr,142.8,109.98206346559606,32.817936534403955
+composition_minimal,bayesian_ridge,9,Xenius,"Stick Tech,",107.3,108.92488900253791,-1.6248890025379126
+composition_minimal,bayesian_ridge,10,x-tra fil,VOCO,137.0,111.49473566512698,25.50526433487302
+composition_minimal,bayesian_ridge,11,Heliomolar Radiopaque,Vivadent,78.0,110.78377189001768,-32.783771890017675
+composition_minimal,bayesian_ridge,12,Palfique Estelite,Tokoyama,74.0,110.47676545442262,-36.47676545442262
+composition_minimal,bayesian_ridge,13,Herculite XR,Kerr,125.0,107.73301877012517,17.26698122987483
+composition_minimal,bayesian_ridge,14,TPH,Caulk Dentsply,116.0,108.23484466482131,7.76515533517869
+composition_minimal,bayesian_ridge,15,Admira Fusion,VOCO,86.0,121.00876177833888,-35.00876177833888
+composition_minimal,bayesian_ridge,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,108.22942591291623,49.77057408708377
+composition_minimal,bayesian_ridge,17,Filtek Supreme XTE,3M-ESPE,120.0,120.91260158296573,-0.9126015829657348
+composition_minimal,bayesian_ridge,18,Gaenial Anterior,GC,93.0,112.66284884735404,-19.66284884735404
+composition_minimal,bayesian_ridge,19,Grandio,VOCO,128.0,111.95164259477285,16.04835740522715
+composition_minimal,bayesian_ridge,20,Venus Pear,Heraeus Kulzer,67.5,133.95640396924713,-66.45640396924713
+composition_minimal,huber,0,ExthetX Plus,Dentsply,120.03,132.89935862661892,-12.869358626618919
+composition_minimal,huber,1,Filtek Supreme Plus,3M-ESPE,96.77,111.43630228045211,-14.666302280452115
+composition_minimal,huber,2,Surefill SDR flow,Dentsply Caulk,131.8,107.86880967655084,23.931190323449172
+composition_minimal,huber,3,Filtek Bulk Fill,3M ESPE,122.4,65.6251043947648,56.7748956052352
+composition_minimal,huber,4,Herculite Classic,Kerr,76.3,111.70516323452722,-35.40516323452722
+composition_minimal,huber,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,96.2947765316229,24.505223468377096
+composition_minimal,huber,6,EverX Posterior,GC,103.4,105.77261460993749,-2.372614609937486
+composition_minimal,huber,7,Venus® bulk fill,Heraeus Kulzer,122.7,93.32331837026878,29.376681629731223
+composition_minimal,huber,8,Sonic Fill,Kerr,142.8,117.03710542959794,25.762894570402068
+composition_minimal,huber,9,Xenius,"Stick Tech,",107.3,90.93429638837878,16.365703611621214
+composition_minimal,huber,10,x-tra fil,VOCO,137.0,123.9821569644497,13.0178430355503
+composition_minimal,huber,11,Heliomolar Radiopaque,Vivadent,78.0,114.45823206429523,-36.45823206429523
+composition_minimal,huber,12,Palfique Estelite,Tokoyama,74.0,115.36102235458685,-41.36102235458685
+composition_minimal,huber,13,Herculite XR,Kerr,125.0,110.69168134195043,14.308318658049572
+composition_minimal,huber,14,TPH,Caulk Dentsply,116.0,110.16948917095665,5.830510829043348
+composition_minimal,huber,15,Admira Fusion,VOCO,86.0,146.34602746939035,-60.34602746939035
+composition_minimal,huber,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,-580.4098640490373,738.4098640490373
+composition_minimal,huber,17,Filtek Supreme XTE,3M-ESPE,120.0,104.04546720603427,15.954532793965726
+composition_minimal,huber,18,Gaenial Anterior,GC,93.0,69.63809095158311,23.36190904841689
+composition_minimal,huber,19,Grandio,VOCO,128.0,157.52981138497952,-29.529811384979524
+composition_minimal,huber,20,Venus Pear,Heraeus Kulzer,67.5,156.71190107807553,-89.21190107807553
+composition_minimal,svr_rbf,0,ExthetX Plus,Dentsply,120.03,118.62558792238814,1.404412077611866
+composition_minimal,svr_rbf,1,Filtek Supreme Plus,3M-ESPE,96.77,119.80056421929322,-23.030564219293225
+composition_minimal,svr_rbf,2,Surefill SDR flow,Dentsply Caulk,131.8,116.45939262872132,15.340607371278693
+composition_minimal,svr_rbf,3,Filtek Bulk Fill,3M ESPE,122.4,117.19955211523097,5.200447884769034
+composition_minimal,svr_rbf,4,Herculite Classic,Kerr,76.3,119.10574562845157,-42.805745628451575
+composition_minimal,svr_rbf,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,117.47057776949052,3.329422230509479
+composition_minimal,svr_rbf,6,EverX Posterior,GC,103.4,119.27422956274347,-15.874229562743466
+composition_minimal,svr_rbf,7,Venus® bulk fill,Heraeus Kulzer,122.7,117.96645230257876,4.733547697421244
+composition_minimal,svr_rbf,8,Sonic Fill,Kerr,142.8,117.61366388139744,25.18633611860257
+composition_minimal,svr_rbf,9,Xenius,"Stick Tech,",107.3,119.35241151977205,-12.05241151977205
+composition_minimal,svr_rbf,10,x-tra fil,VOCO,137.0,118.45099162500081,18.54900837499919
+composition_minimal,svr_rbf,11,Heliomolar Radiopaque,Vivadent,78.0,119.91771351866724,-41.91771351866724
+composition_minimal,svr_rbf,12,Palfique Estelite,Tokoyama,74.0,119.25459554410205,-45.254595544102045
+composition_minimal,svr_rbf,13,Herculite XR,Kerr,125.0,116.47680838054703,8.523191619452973
+composition_minimal,svr_rbf,14,TPH,Caulk Dentsply,116.0,119.19677950654557,-3.1967795065455675
+composition_minimal,svr_rbf,15,Admira Fusion,VOCO,86.0,120.71834693962522,-34.71834693962522
+composition_minimal,svr_rbf,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,118.17197746304795,39.82802253695205
+composition_minimal,svr_rbf,17,Filtek Supreme XTE,3M-ESPE,120.0,117.92798874854175,2.0720112514582496
+composition_minimal,svr_rbf,18,Gaenial Anterior,GC,93.0,119.86161541136799,-26.861615411367993
+composition_minimal,svr_rbf,19,Grandio,VOCO,128.0,117.69672617801515,10.303273821984845
+composition_minimal,svr_rbf,20,Venus Pear,Heraeus Kulzer,67.5,119.87338195203247,-52.373381952032474
+composition_minimal,gpr_fixed_kernel,0,ExthetX Plus,Dentsply,120.03,110.85699803884958,9.173001961150419
+composition_minimal,gpr_fixed_kernel,1,Filtek Supreme Plus,3M-ESPE,96.77,111.501817174009,-14.73181717400901
+composition_minimal,gpr_fixed_kernel,2,Surefill SDR flow,Dentsply Caulk,131.8,91.26493308150935,40.53506691849066
+composition_minimal,gpr_fixed_kernel,3,Filtek Bulk Fill,3M ESPE,122.4,109.76673370386554,12.633266296134465
+composition_minimal,gpr_fixed_kernel,4,Herculite Classic,Kerr,76.3,112.29507459696138,-35.99507459696139
+composition_minimal,gpr_fixed_kernel,5,Tetric EvoCeram Bulk Fill,Ivoclar Vivadent,120.8,109.69663012451366,11.103369875486337
+composition_minimal,gpr_fixed_kernel,6,EverX Posterior,GC,103.4,108.86920463051248,-5.469204630512479
+composition_minimal,gpr_fixed_kernel,7,Venus® bulk fill,Heraeus Kulzer,122.7,110.16814648328278,12.53185351671722
+composition_minimal,gpr_fixed_kernel,8,Sonic Fill,Kerr,142.8,105.12250503722666,37.67749496277335
+composition_minimal,gpr_fixed_kernel,9,Xenius,"Stick Tech,",107.3,111.05172440923668,-3.7517244092366866
+composition_minimal,gpr_fixed_kernel,10,x-tra fil,VOCO,137.0,109.66512303010609,27.334876969893912
+composition_minimal,gpr_fixed_kernel,11,Heliomolar Radiopaque,Vivadent,78.0,114.38661422280873,-36.38661422280873
+composition_minimal,gpr_fixed_kernel,12,Palfique Estelite,Tokoyama,74.0,118.93957719038833,-44.939577190388334
+composition_minimal,gpr_fixed_kernel,13,Herculite XR,Kerr,125.0,109.81466302878172,15.185336971218277
+composition_minimal,gpr_fixed_kernel,14,TPH,Caulk Dentsply,116.0,110.92295108210693,5.077048917893066
+composition_minimal,gpr_fixed_kernel,15,Admira Fusion,VOCO,86.0,127.91838074723276,-41.91838074723276
+composition_minimal,gpr_fixed_kernel,16,Clearfil Majesty Posterior,Kuraray Dental,158.0,108.44000000000001,49.55999999999999
+composition_minimal,gpr_fixed_kernel,17,Filtek Supreme XTE,3M-ESPE,120.0,110.34,9.659999999999997
+composition_minimal,gpr_fixed_kernel,18,Gaenial Anterior,GC,93.0,111.83156223730799,-18.831562237307992
+composition_minimal,gpr_fixed_kernel,19,Grandio,VOCO,128.0,110.88793049789173,17.11206950210827
+composition_minimal,gpr_fixed_kernel,20,Venus Pear,Heraeus Kulzer,67.5,112.965,-45.465

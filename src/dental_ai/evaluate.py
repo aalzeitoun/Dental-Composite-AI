@@ -34,37 +34,70 @@ def load_modeling_table(input_path: str | Path) -> pd.DataFrame:
 
 
 def feature_sets() -> Dict[str, List[str]]:
-    composition = [
+    """Named feature sets for small-data ablation experiments."""
+    filler_numeric = [
         "filler_wt_pct",
         "filler_vol_pct",
         "missing_filler_wt",
         "missing_filler_vol",
-        "has_bis_gma",
-        "has_bis_ema",
-        "has_udma",
-        "has_tegdma",
-        "has_pmma",
-        "has_epoxy_silorane",
-        "has_silica",
-        "has_zirconia",
-        "has_barium",
-        "has_quartz",
-        "has_fiber",
-        "has_nanofiller_text",
-        "is_flowable",
-        "is_microhybrid",
-        "is_nanohybrid_or_nanofilled",
-        "is_bulk_fill",
     ]
-    property_assisted = composition + [
+    morphology = [
+        "morph_has_nano",
+        "morph_has_micro",
+        "morph_has_hybrid",
+        "morph_has_cluster",
+        "morph_has_prepolymer",
+        "morph_is_flowable",
+        "morph_is_bulk_fill",
+        "particle_size_min_nm",
+        "particle_size_max_nm",
+        "particle_size_known",
+    ]
+    monomer = [
+        "monomer_known",
+        "monomer_descriptor_count",
+        "monomer_has_base_resin",
+        "monomer_has_diluent",
+        "monomer_has_bis_gma",
+        "monomer_has_bis_ema",
+        "monomer_has_udma",
+        "monomer_has_tegdma",
+        "monomer_has_ebpdma_ebpadma",
+        "monomer_has_pmma",
+        "monomer_has_silorane_epoxy",
+        "monomer_has_methacrylate_silane",
+    ]
+    filler_chemistry = [
+        "filler_known",
+        "filler_chemistry_count",
+        "filler_is_radiopaque_chemistry",
+        "filler_has_silica_sio2",
+        "filler_has_zirconia_zr",
+        "filler_has_barium_ba",
+        "filler_has_aluminum_alumina_al",
+        "filler_has_boron_b",
+        "filler_has_fluoride_f",
+        "filler_has_ytterbium_yb",
+        "filler_has_quartz",
+        "filler_has_glass",
+        "filler_has_fiber",
+        "filler_has_titanium_tio2",
+        "filler_has_zinc_zno",
+    ]
+    property_assisted = [
         "hardness_mean",
         "hardness_sd",
         "elastic_modulus_mean",
         "elastic_modulus_sd",
     ]
+
+    composition_minimal = filler_numeric + morphology
+    composition_text = composition_minimal + monomer + filler_chemistry
     return {
-        "composition_only": composition,
-        "property_assisted": property_assisted,
+        "filler_numeric_only": filler_numeric,
+        "composition_minimal": composition_minimal,
+        "composition_text_descriptors": composition_text,
+        "property_assisted": composition_text + property_assisted,
     }
 
 

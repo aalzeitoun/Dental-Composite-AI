@@ -1,0 +1,98 @@
+{
+  "n_raw_rows_with_target": 21,
+  "target": "flexural_strength_mean",
+  "validation": "LeaveOneOut; preprocessing is fit inside each fold",
+  "augmentation": "none",
+  "best_by_rmse": [
+    {
+      "feature_set": "property_assisted",
+      "model": "gpr_fixed_kernel",
+      "n_samples": 21,
+      "mae": 21.11217519476586,
+      "rmse": 25.139218870326335,
+      "r2": -0.09314356029636373,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "filler_numeric_only",
+      "model": "dummy_mean",
+      "n_samples": 21,
+      "mae": 21.493000000000002,
+      "rmse": 25.246575500451545,
+      "r2": -0.10250000000000026,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_text_descriptors",
+      "model": "dummy_mean",
+      "n_samples": 21,
+      "mae": 21.493000000000002,
+      "rmse": 25.246575500451545,
+      "r2": -0.10250000000000026,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_minimal",
+      "model": "dummy_mean",
+      "n_samples": 21,
+      "mae": 21.493000000000002,
+      "rmse": 25.246575500451545,
+      "r2": -0.10250000000000026,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "property_assisted",
+      "model": "dummy_mean",
+      "n_samples": 21,
+      "mae": 21.493000000000002,
+      "rmse": 25.246575500451545,
+      "r2": -0.10250000000000026,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "filler_numeric_only",
+      "model": "ridge_alpha_10",
+      "n_samples": 21,
+      "mae": 21.8538241847637,
+      "rmse": 25.918438034082847,
+      "r2": -0.16196030864726363,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "property_assisted",
+      "model": "svr_rbf",
+      "n_samples": 21,
+      "mae": 20.406258916003136,
+      "rmse": 26.001866540668267,
+      "r2": -0.1694527843545599,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_text_descriptors",
+      "model": "gpr_fixed_kernel",
+      "n_samples": 21,
+      "mae": 22.01384123942737,
+      "rmse": 26.009111861922715,
+      "r2": -0.1701046022995858,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_text_descriptors",
+      "model": "svr_rbf",
+      "n_samples": 21,
+      "mae": 20.528555395527746,
+      "rmse": 26.085944112260123,
+      "r2": -0.17702791113243155,
+      "fold_errors": ""
+    },
+    {
+      "feature_set": "composition_minimal",
+      "model": "svr_rbf",
+      "n_samples": 21,
+      "mae": 20.59788879941148,
+      "rmse": 26.086660594006112,
+      "r2": -0.17709256898729775,
+      "fold_errors": ""
+    }
+  ]
+}

@@ -31,3 +31,28 @@ PYTHONPATH=src pytest -q
 3. Improve parsers only after this baseline is stable.
 4. Add visual diagnostics from out-of-fold predictions.
 5. Rewrite the public project narrative as small-data materials informatics.
+
+## Step 2: deterministic descriptor parsing and ablation
+
+This step adds `src/dental_ai/text_descriptors.py`, an auditable descriptor layer for the small-data regime. It avoids high-dimensional tokenization and instead extracts a small number of deterministic flags:
+
+- monomer family indicators such as Bis-GMA, Bis-EMA, UDMA, TEGDMA, EBPDMA/EBPADMA, PMMA, epoxy/silorane, and methacrylate/silane text;
+- filler chemistry indicators such as silica/SiO2, zirconia/Zr, barium/Ba, aluminum/alumina/Al, boron/B, fluoride/F, ytterbium/Yb, quartz, glass/ceramic, fiber, titanium/TiO2, and zinc/ZnO;
+- morphology indicators such as nano, micro, hybrid, cluster, prepolymer, flowable, and bulk-fill;
+- approximate particle-size min/max in nm when explicitly present in the filler text.
+
+The evaluation now runs feature-set ablations under the same leakage-free leave-one-out protocol:
+
+1. `filler_numeric_only`
+2. `composition_minimal`
+3. `composition_text_descriptors`
+4. `property_assisted`
+
+Generated outputs are in `reports/descriptor_ablation/`, including:
+
+- `modeling_table.csv`
+- `descriptor_audit.csv`
+- `metrics_summary.csv`
+- out-of-fold predictions for each feature set
+
+Current result: the richer text descriptors still do **not** produce a robust model that clearly beats the dummy baseline. The best run is `property_assisted + gpr_fixed_kernel`, with RMSE about `25.14` and R² about `-0.09`, only marginally different from the dummy mean baseline RMSE of about `25.25`. This reinforces the current conclusion: the project should be presented as small-data materials informatics, not as a high-accuracy predictor yet.
