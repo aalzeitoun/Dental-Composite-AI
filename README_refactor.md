@@ -56,3 +56,52 @@ Generated outputs are in `reports/descriptor_ablation/`, including:
 - out-of-fold predictions for each feature set
 
 Current result: the richer text descriptors still do **not** produce a robust model that clearly beats the dummy baseline. The best run is `property_assisted + gpr_fixed_kernel`, with RMSE about `25.14` and R² about `-0.09`, only marginally different from the dummy mean baseline RMSE of about `25.25`. This reinforces the current conclusion: the project should be presented as small-data materials informatics, not as a high-accuracy predictor yet.
+
+## Step 3: reproducible environment
+
+This step adds a repo-ready Python package configuration and Docker environment.
+
+### Local development
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -e ".[dev]"
+python -m pytest
+```
+
+Run the validation pipeline:
+
+```bash
+dental-evaluate --input data/raw/original_dataset.csv --out reports/leak_free_validation
+```
+
+Equivalent module command:
+
+```bash
+python -m dental_ai.evaluate --input data/raw/original_dataset.csv --out reports/leak_free_validation
+```
+
+### Docker
+
+```bash
+docker build -t dental-composite-ai .
+docker run --rm dental-composite-ai
+```
+
+Run evaluation inside Docker:
+
+```bash
+docker run --rm dental-composite-ai dental-evaluate --input data/raw/original_dataset.csv --out reports/leak_free_validation
+```
+
+### Git commands for this step
+
+```bash
+git checkout refactor/small-data-materials-ai
+
+git add Dockerfile .dockerignore Makefile pyproject.toml README_refactor.md reports/.gitkeep
+
+git commit -m "Add reproducible package and Docker environment"
+
+git push
+```
