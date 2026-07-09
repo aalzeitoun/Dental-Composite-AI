@@ -105,3 +105,30 @@ git commit -m "Add reproducible package and Docker environment"
 
 git push
 ```
+
+## Step 4: Scientific data normalization and validation
+
+The project now includes a scientific data layer that normalizes raw literature-extracted values into explicit measurement columns and produces validation reports.
+
+Run locally:
+
+```bash
+python -m dental_ai.validate
+# or, after installing the package
+# dental-validate
+```
+
+Run with Docker:
+
+```bash
+docker build -t dental-composite-ai .
+docker run --rm dental-composite-ai dental-validate
+```
+
+Generated outputs:
+
+- `data/processed/normalized_dataset.csv`
+- `reports/data_validation/dataset_validation.md`
+- `reports/data_validation/dataset_validation.json`
+
+The validator intentionally reports missing targets and ambiguous filler-percentage parses as warnings instead of silently dropping or coercing rows.

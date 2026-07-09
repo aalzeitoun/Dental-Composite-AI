@@ -1,14 +1,13 @@
-.PHONY: install test evaluate docker-build docker-test docker-evaluate
-
-install:
-	python -m pip install --upgrade pip
-	python -m pip install -e ".[dev]"
+.PHONY: test evaluate validate docker-build docker-test docker-validate clean
 
 test:
 	python -m pytest
 
 evaluate:
-	dental-evaluate --input data/raw/original_dataset.csv --out reports/leak_free_validation
+	dental-evaluate
+
+validate:
+	dental-validate
 
 docker-build:
 	docker build -t dental-composite-ai .
@@ -16,5 +15,8 @@ docker-build:
 docker-test:
 	docker run --rm dental-composite-ai
 
-docker-evaluate:
-	docker run --rm dental-composite-ai dental-evaluate --input data/raw/original_dataset.csv --out reports/leak_free_validation
+docker-validate:
+	docker run --rm dental-composite-ai dental-validate
+
+clean:
+	rm -rf .pytest_cache src/*.egg-info src/dental_ai/__pycache__ tests/__pycache__

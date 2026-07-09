@@ -1,0 +1,41 @@
+{
+  "generated_at_utc": "2026-07-09T10:51:43.716014+00:00",
+  "parser_version": "0.1.0",
+  "status": "PASS WITH WARNINGS",
+  "rows": 24,
+  "target_available": 21,
+  "missing_targets": 3,
+  "filler_parse_warnings": 1,
+  "errors": 0,
+  "warnings": 4,
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "missing_target",
+      "message": "Flexural-strength target is missing; row will be excluded from supervised modeling.",
+      "row": "DC0002",
+      "column": "flexural_strength_mean_mpa"
+    },
+    {
+      "severity": "warning",
+      "code": "missing_target",
+      "message": "Flexural-strength target is missing; row will be excluded from supervised modeling.",
+      "row": "DC0004",
+      "column": "flexural_strength_mean_mpa"
+    },
+    {
+      "severity": "warning",
+      "code": "missing_target",
+      "message": "Flexural-strength target is missing; row will be excluded from supervised modeling.",
+      "row": "DC0005",
+      "column": "flexural_strength_mean_mpa"
+    },
+    {
+      "severity": "warning",
+      "code": "filler_parse_warning",
+      "message": "Filler percentage needs manual review: wt+multiple_wt_ambiguous.",
+      "row": "DC0023",
+      "column": "Filler percentage"
+    }
+  ]
+}
