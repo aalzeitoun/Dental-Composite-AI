@@ -1,0 +1,64 @@
+column,missing_count,missing_fraction
+particle_size_max_nm,21,0.875
+particle_size_min_nm,21,0.875
+Resin Monomer,10,0.4166666666666667
+Type,8,0.3333333333333333
+elastic_modulus_sd_gpa,7,0.2916666666666667
+elastic_modulus_mean_gpa,7,0.2916666666666667
+modulus of elasticity E [GPa],7,0.2916666666666667
+filler_wt_pct,5,0.20833333333333334
+filler_vol_pct,5,0.20833333333333334
+Filler,4,0.16666666666666666
+flexural_strength_sd_mpa,3,0.125
+hardness_mean_n_per_mm2,3,0.125
+Hardness N/mm2,3,0.125
+Flexure strength Mpa,3,0.125
+hardness_sd_n_per_mm2,3,0.125
+flexural_strength_mean_mpa,3,0.125
+Filler percentage,1,0.041666666666666664
+flexural_strength_parse_status,0,0.0
+original_sample_id,0,0.0
+Composite,0,0.0
+hardness_parse_status,0,0.0
+record_id,0,0.0
+Manufacturer,0,0.0
+missing_filler_wt,0,0.0
+missing_filler_vol,0,0.0
+filler_pct_warning,0,0.0
+monomer_has_bis_gma,0,0.0
+monomer_has_bis_ema,0,0.0
+monomer_has_udma,0,0.0
+elastic_modulus_parse_status,0,0.0
+filler_pct_parse_status,0,0.0
+monomer_has_ebpdma_ebpadma,0,0.0
+monomer_has_tegdma,0,0.0
+monomer_has_pmma,0,0.0
+monomer_has_silorane_epoxy,0,0.0
+monomer_descriptor_count,0,0.0
+monomer_has_diluent,0,0.0
+monomer_has_methacrylate_silane,0,0.0
+monomer_known,0,0.0
+filler_has_zirconia_zr,0,0.0
+filler_has_barium_ba,0,0.0
+filler_has_aluminum_alumina_al,0,0.0
+filler_has_boron_b,0,0.0
+filler_has_fluoride_f,0,0.0
+filler_has_ytterbium_yb,0,0.0
+monomer_has_base_resin,0,0.0
+filler_has_silica_sio2,0,0.0
+filler_has_glass,0,0.0
+filler_has_quartz,0,0.0
+filler_has_fiber,0,0.0
+filler_has_titanium_tio2,0,0.0
+morph_has_micro,0,0.0
+morph_has_hybrid,0,0.0
+filler_has_zinc_zno,0,0.0
+morph_has_nano,0,0.0
+morph_has_prepolymer,0,0.0
+morph_has_cluster,0,0.0
+morph_is_flowable,0,0.0
+morph_is_bulk_fill,0,0.0
+filler_chemistry_count,0,0.0
+filler_known,0,0.0
+filler_is_radiopaque_chemistry,0,0.0
+particle_size_known,0,0.0

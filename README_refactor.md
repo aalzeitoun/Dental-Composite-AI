@@ -132,3 +132,20 @@ Generated outputs:
 - `reports/data_validation/dataset_validation.json`
 
 The validator intentionally reports missing targets and ambiguous filler-percentage parses as warnings instead of silently dropping or coercing rows.
+
+
+## Step 5: Reproducible exploratory data analysis
+
+Generate EDA from the validated normalized dataset:
+
+```bash
+dental-eda
+```
+
+With Docker:
+
+```bash
+docker run --rm dental-composite-ai dental-eda
+```
+
+Outputs are written to `reports/eda/`, including dataset health metadata, feature statistics, target correlations, missingness summaries, and reproducible figures. Correlation results are descriptive only because the dataset is small and incomplete.

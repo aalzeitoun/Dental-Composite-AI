@@ -1,0 +1,16 @@
+{
+  "rows": 24,
+  "columns": 63,
+  "target_available": 21,
+  "missing_targets": 3,
+  "duplicate_composite_records": 0,
+  "mean_missing_fraction": 0.07539682539682539,
+  "record_ids_unique": true,
+  "strongest_numeric_signal": {
+    "feature": "filler_wt_pct",
+    "n": 16,
+    "pearson": 0.4540511414555752,
+    "spearman": 0.3929360887182612
+  },
+  "recommendation": "Increase independent observations before relying on high-capacity models."
+}

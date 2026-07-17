@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dental-composite-ai"
-version = "0.4.0"
+version = "0.5.0"
 description = "Small-data materials informatics pipeline for dental composite flexural-strength prediction."
 readme = "README_refactor.md"
 requires-python = ">=3.10"
@@ -12,6 +12,8 @@ dependencies = [
     "numpy",
     "pandas",
     "scikit-learn",
+    "matplotlib",
+    "tabulate",
 ]
 
 [project.optional-dependencies]
@@ -22,6 +24,7 @@ dev = [
 [project.scripts]
 dental-evaluate = "dental_ai.evaluate:main"
 dental-validate = "dental_ai.validate:main"
+dental-eda = "dental_ai.eda:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
