@@ -1,4 +1,4 @@
-.PHONY: test evaluate validate eda feature-select docker-build docker-test docker-validate docker-eda docker-feature-select clean
+.PHONY: test evaluate validate eda feature-select benchmark docker-build docker-test docker-validate docker-eda docker-feature-select docker-benchmark clean
 
 test:
 	python -m pytest
@@ -15,6 +15,9 @@ eda:
 feature-select:
 	dental-feature-select
 
+benchmark:
+	dental-benchmark
+
 docker-build:
 	docker build -t dental-composite-ai .
 
@@ -29,6 +32,9 @@ docker-eda:
 
 docker-feature-select:
 	docker run --rm dental-composite-ai dental-feature-select
+
+docker-benchmark:
+	docker run --rm dental-composite-ai dental-benchmark
 
 clean:
 	rm -rf .pytest_cache src/*.egg-info src/dental_ai/__pycache__ tests/__pycache__

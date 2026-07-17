@@ -1,0 +1,12 @@
+{
+  "feature_set": "composition_without_morphology",
+  "n_features": 32,
+  "n_samples": 21,
+  "best_model": "gaussian_process_matern",
+  "best_rmse": 25.34795285114761,
+  "best_mae": 21.398317521419795,
+  "best_r2": -0.11137193051588312,
+  "rmse_improvement_vs_dummy": -0.10137735069606535,
+  "beats_dummy_rmse": false,
+  "models_evaluated": 13
+}

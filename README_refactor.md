@@ -164,3 +164,20 @@ docker run --rm dental-composite-ai dental-feature-select
 Outputs are written to `reports/feature_selection/`. The report compares cumulative
 composition sets and leave-one-group-out ablations against a mean baseline. Rankings
 are exploratory because the dataset contains only 21 target observations.
+
+
+## Step 7: leak-free model benchmark
+
+Run a fixed, auditable benchmark of small-data regressors using the feature groups defined in Step 6:
+
+```bash
+dental-benchmark
+```
+
+Docker:
+
+```bash
+docker run --rm dental-composite-ai dental-benchmark
+```
+
+Artifacts are written to `reports/model_benchmark/`, including ranked metrics, leave-one-out predictions, the exact feature manifest, a JSON summary, and a Markdown scientific report. Hyperparameters are fixed before evaluation; the command does not tune and report on the same folds.
