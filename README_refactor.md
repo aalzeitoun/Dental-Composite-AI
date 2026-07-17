@@ -181,3 +181,20 @@ docker run --rm dental-composite-ai dental-benchmark
 ```
 
 Artifacts are written to `reports/model_benchmark/`, including ranked metrics, leave-one-out predictions, the exact feature manifest, a JSON summary, and a Markdown scientific report. Hyperparameters are fixed before evaluation; the command does not tune and report on the same folds.
+
+
+## Step 8: bootstrap uncertainty estimation
+
+Estimate empirical prediction intervals while keeping each held-out composite outside preprocessing, model fitting, and bootstrap resampling:
+
+```bash
+dental-uncertainty
+```
+
+Docker:
+
+```bash
+docker run --rm dental-composite-ai dental-uncertainty
+```
+
+Artifacts are written to `reports/uncertainty/`, including out-of-fold intervals, empirical coverage, calibration figures, the exact feature manifest, and a scientific limitations report. These bootstrap intervals are exploratory and do not provide guaranteed future-sample coverage.

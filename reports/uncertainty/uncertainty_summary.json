@@ -1,0 +1,50 @@
+{
+  "model": "gaussian_process_matern",
+  "feature_set": "composition_without_morphology",
+  "n_features": 32,
+  "n_samples": 21,
+  "bootstrap_replicates_requested": 100,
+  "rmse": 25.34795285114761,
+  "mae": 21.398317521419795,
+  "r2": -0.11137193051588312,
+  "mean_bootstrap_sd": 5.351842243767152,
+  "spearman_uncertainty_vs_absolute_error": -0.22987012987012986,
+  "intervals": [
+    {
+      "method": "bootstrap",
+      "nominal_level": 0.8,
+      "empirical_coverage": 0.14285714285714285,
+      "coverage_gap": -0.6571428571428573,
+      "mean_interval_width": 13.34149890646673,
+      "median_interval_width": 13.238949506984696,
+      "n_samples": 21
+    },
+    {
+      "method": "bootstrap",
+      "nominal_level": 0.95,
+      "empirical_coverage": 0.19047619047619047,
+      "coverage_gap": -0.7595238095238095,
+      "mean_interval_width": 20.434370592130232,
+      "median_interval_width": 20.397193132185492,
+      "n_samples": 21
+    },
+    {
+      "method": "residual",
+      "nominal_level": 0.8,
+      "empirical_coverage": 0.8571428571428571,
+      "coverage_gap": 0.05714285714285705,
+      "mean_interval_width": 72.13238738734114,
+      "median_interval_width": 71.67401797621321,
+      "n_samples": 21
+    },
+    {
+      "method": "residual",
+      "nominal_level": 0.95,
+      "empirical_coverage": 0.9523809523809523,
+      "coverage_gap": 0.0023809523809523725,
+      "mean_interval_width": 98.56460570489786,
+      "median_interval_width": 99.98399504443336,
+      "n_samples": 21
+    }
+  ]
+}
