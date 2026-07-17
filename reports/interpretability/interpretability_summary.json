@@ -1,0 +1,18 @@
+{
+  "feature_set": "composition_without_morphology",
+  "model": "gaussian_process_matern",
+  "n_samples": 21,
+  "n_features": 32,
+  "model_loo_rmse": 25.34795285114761,
+  "dummy_loo_rmse": 25.246575500451545,
+  "beats_dummy_rmse": false,
+  "top_feature": "filler_pct_warning",
+  "top_feature_rmse_increase": 0.17695469672163,
+  "permutation_cv_rmse": 26.20848215202083,
+  "effect_features_generated": [
+    "filler_vol_pct",
+    "filler_wt_pct",
+    "monomer_descriptor_count"
+  ],
+  "interpretation_status": "exploratory_only"
+}

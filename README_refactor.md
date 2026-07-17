@@ -198,3 +198,14 @@ docker run --rm dental-composite-ai dental-uncertainty
 ```
 
 Artifacts are written to `reports/uncertainty/`, including out-of-fold intervals, empirical coverage, calibration figures, the exact feature manifest, and a scientific limitations report. These bootstrap intervals are exploratory and do not provide guaranteed future-sample coverage.
+
+
+## Step 9: guarded model interpretability
+
+Run:
+
+```bash
+dental-interpret
+```
+
+This generates cross-validated permutation importance and exploratory ICE/PDP-style effect curves under `reports/interpretability/`. Because the current best model does not outperform the dummy baseline, all interpretations are explicitly labeled exploratory rather than causal or predictive evidence.
