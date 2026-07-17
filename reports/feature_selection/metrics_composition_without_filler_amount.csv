@@ -1,0 +1,5 @@
+feature_set,model,n_samples,n_features,mae,rmse,r2,fold_errors
+composition_without_filler_amount,dummy_mean,21,37,21.493000000000002,25.246575500451545,-0.10250000000000026,
+composition_without_filler_amount,bayesian_ridge,21,37,25.39878044285634,36.28902225624272,-1.2778450430809052,
+composition_without_filler_amount,ridge_alpha_10,21,37,46.11133351982215,110.39856079143047,-20.081449384238606,
+composition_without_filler_amount,ridge_alpha_1,21,37,61.81455476505475,171.12171457736875,-49.65051769667445,

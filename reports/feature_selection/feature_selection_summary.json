@@ -1,0 +1,24 @@
+{
+  "input": "data/processed/normalized_dataset.csv",
+  "target": "flexural_strength_mean_mpa",
+  "n_target_rows": 21,
+  "validation": "LeaveOneOut; all preprocessing fitted inside each fold",
+  "augmentation": "none",
+  "best_configuration": {
+    "feature_set": "composition_without_morphology",
+    "model": "bayesian_ridge",
+    "n_samples": 21,
+    "n_features": 32,
+    "mae": 21.707686251592015,
+    "rmse": 25.635658054041865,
+    "r2": -0.1367437696610725,
+    "fold_errors": "",
+    "dummy_rmse": 25.246575500451545,
+    "dummy_mae": 21.493000000000002,
+    "rmse_improvement_vs_dummy": -0.3890825535903204,
+    "mae_improvement_vs_dummy": -0.21468625159201338,
+    "beats_dummy_rmse": false
+  },
+  "n_non_dummy_configurations_beating_baseline": 0,
+  "caution": "Exploratory ranking only; confirm on an expanded external dataset."
+}

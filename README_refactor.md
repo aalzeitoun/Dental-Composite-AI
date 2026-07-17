@@ -149,3 +149,18 @@ docker run --rm dental-composite-ai dental-eda
 ```
 
 Outputs are written to `reports/eda/`, including dataset health metadata, feature statistics, target correlations, missingness summaries, and reproducible figures. Correlation results are descriptive only because the dataset is small and incomplete.
+
+
+## Step 6: Feature selection and ablation
+
+Run a leakage-free comparison of domain-defined feature groups:
+
+```bash
+dental-feature-select
+# or
+docker run --rm dental-composite-ai dental-feature-select
+```
+
+Outputs are written to `reports/feature_selection/`. The report compares cumulative
+composition sets and leave-one-group-out ablations against a mean baseline. Rankings
+are exploratory because the dataset contains only 21 target observations.
