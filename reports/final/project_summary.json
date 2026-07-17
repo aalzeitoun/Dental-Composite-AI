@@ -1,0 +1,18 @@
+{
+  "dataset_rows": 24,
+  "target_available": 21,
+  "missing_targets": 3,
+  "validation_status": "PASS WITH WARNINGS",
+  "best_model": "gaussian_process_matern",
+  "best_rmse_mpa": 25.34795285114761,
+  "best_mae_mpa": 21.398317521419795,
+  "best_r2": -0.11137193051588312,
+  "beats_dummy_rmse": false,
+  "rmse_improvement_vs_dummy_mpa": -0.10137735069606535,
+  "nested_residual_95_coverage": 0.9523809523809523,
+  "nested_residual_95_mean_width_mpa": 98.56460570489786,
+  "interpretation_status": "exploratory_only",
+  "top_exploratory_feature": "filler_pct_warning",
+  "conclusion": "No evaluated model outperformed the mean baseline under leave-one-out validation.",
+  "recommended_next_action": "Expand and independently curate the literature dataset before claiming predictive utility."
+}

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dental-composite-ai"
-version = "0.9.0"
+version = "1.0.0"
 description = "Small-data materials informatics pipeline for dental composite flexural-strength prediction."
 readme = "README_refactor.md"
 requires-python = ">=3.10"
@@ -29,6 +29,7 @@ dental-feature-select = "dental_ai.feature_selection:main"
 dental-benchmark = "dental_ai.model_benchmark:main"
 dental-uncertainty = "dental_ai.uncertainty:main"
 dental-interpret = "dental_ai.interpretability:main"
+dental-report = "dental_ai.reporting:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

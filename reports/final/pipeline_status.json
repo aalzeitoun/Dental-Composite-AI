@@ -1,0 +1,26 @@
+{
+  "started_at_utc": "2026-07-17T22:11:35.129824+00:00",
+  "mode": "reuse_existing",
+  "stages": {
+    "validation": {
+      "status": "reused"
+    },
+    "eda": {
+      "status": "reused"
+    },
+    "feature_selection": {
+      "status": "reused"
+    },
+    "model_benchmark": {
+      "status": "reused"
+    },
+    "uncertainty": {
+      "status": "reused"
+    },
+    "interpretability": {
+      "status": "reused"
+    }
+  },
+  "completed_at_utc": "2026-07-17T22:11:35.130372+00:00",
+  "overall_status": "complete"
+}

@@ -1,0 +1,8 @@
+{
+  "validation": "LeaveOneOut",
+  "preprocessing": "Fitted inside every training fold",
+  "augmentation_in_evaluation": false,
+  "random_seed": 42,
+  "command": "dental-report",
+  "python_executable": "/opt/pyvenv/bin/python"
+}
